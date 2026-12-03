@@ -1,6 +1,7 @@
 [workspace]
 resolver = "3"
 members = ["crates/*", "xtask"]
+exclude = ["vendor/symphonia-format-riff"]
 
 [workspace.package]
 version = "0.5.0"
@@ -38,6 +39,10 @@ proptest = "1"
 wiremock = "0.6"
 assert_cmd = "2"
 tempfile = "3"
+
+[patch.crates-io]
+# Backport https://github.com/pdeljanov/Symphonia/pull/598 until it is released.
+symphonia-format-riff = { path = "vendor/symphonia-format-riff" }
 
 [workspace.lints.rust]
 unsafe_code = "deny"

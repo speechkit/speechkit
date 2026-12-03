@@ -376,8 +376,8 @@
       "kind": "tts",
       "archive": {
         "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/matcha-icefall-zh-baker.tar.bz2",
-        "sha256": "20de2ec034b55562609d6362771c934905dfe11d0f41ec103d593427ad9a7efb",
-        "size": 75463442
+        "sha256": "ae70096b19c6e283ea351a26b8a718ce6427c8bde8c1da22eb46a5478d39a69b",
+        "size": 75455267
       },
       "files": [
         {
@@ -397,8 +397,8 @@
         },
         {
           "path": "model-steps-3.onnx",
-          "sha256": "ef7ebdf5987e16a5836136a51d6f3560ca997ffd33d06a40daab5af92b4b86e5",
-          "size": 75624611
+          "sha256": "47e82b11454edeeb65adc4e44a24fd54c6715cd4d875cc2a20f75545ecc32d4d",
+          "size": 75624188
         },
         {
           "path": "number.fst",
@@ -436,8 +436,8 @@
       "kind": "tts",
       "archive": {
         "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2",
-        "sha256": "c5f7e2d2caf082bc1d20fb70334a61d99d20b484500aad32e7cf84c128ea3298",
-        "size": 349906910
+        "sha256": "60703707bc05ccd48d60e1eb723f38b07d6e474795a0b6a588d7220400e0f7a4",
+        "size": 349886476
       },
       "files": [
         {

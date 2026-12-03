@@ -19,6 +19,10 @@ tower = { version = "0.5", default-features = false, features = ["util"] }
 [workspace]
 members = ["."]
 
+[patch.crates-io]
+# This workspace needs the same WAV parser backport as the main workspace.
+symphonia-format-riff = { path = "../vendor/symphonia-format-riff" }
+
 [[bin]]
 name = "decode_audio"
 path = "fuzz_targets/decode_audio.rs"
